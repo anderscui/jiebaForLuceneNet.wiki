@@ -1,4 +1,4 @@
-## jiebaForLuceneNet
+### jiebaForLuceneNet
 Integrate jieba.NET segmenter with Lucene.NET.
 
 ### 一、若对Lucene.NET不甚熟悉，请先看：
